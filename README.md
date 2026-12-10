@@ -8,8 +8,8 @@ The same filtering idea powers the public radar at [halim.pro/radar](https://hal
 
 ## What it does
 
-1. **Collects** Hacker News stories from the last 24 hours (40+ points), GitHub repos created in the last 7 days, and the latest releases of the repos you list.
-2. **Keeps builder news only.** A story must match one of your topic keywords *and* look like something you can use (a launch, a release, an SDK, an open-source project). Politics, lawsuits, funding rounds and stock news are dropped.
+1. **Collects** Hacker News stories from the last 24 hours (40+ points), GitHub repos created in the last 7 days, and the newest versioned release of each repo you list (floating tags like `stable` are ignored).
+2. **Keeps builder news only.** A story must match one of your topic keywords *and* look like something you can use (a launch, a release, an SDK, an open-source project). Keywords match whole words, so `rag` never matches "storage". Politics, lawsuits, funding rounds and stock news are dropped.
 3. **Filters star-farmed repos.** Repos under 50 KB, under 50 stars, or with a fork-to-star ratio outside 0.02 to 0.4 are skipped. Real projects get forked; bought stars don't.
 4. **Ranks** stories by points and comments, weighted by age, and repos by stars per day.
 5. **Never repeats itself.** Everything it sends is remembered, so tomorrow's digest only has new items.
