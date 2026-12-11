@@ -2,6 +2,8 @@
 
 A daily digest of what moved in AI agents and automation, filtered for people who build. Every morning it reads Hacker News, new GitHub repos and the release pages of the tools you follow, keeps what matters, and sends one digest to Telegram and email.
 
+**Import it in one click from the official n8n template library: [n8n.io/workflows/24725](https://n8n.io/workflows/24725).** The JSON in this repo is the same workflow.
+
 The same filtering idea powers the public radar at [halim.pro/radar](https://halim.pro/radar).
 
 ![Email digest, rendered with sample data](email-preview.png)
